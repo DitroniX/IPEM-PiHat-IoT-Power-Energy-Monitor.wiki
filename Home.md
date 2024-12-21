@@ -1,6 +1,6 @@
-Welcome to the IPEM-PiHat-IoT-Power-Energy-Monitor wiki!
+Welcome to the IPEM Raspberry Pi PiHat IoT Power Energy Monitor wiki!
 
-# IPEM-PiHat-IoT-Power-Energy-Monitor - PREVIEW
+# IPEM Raspberry Pi PiHat IoT Power Energy Monitor - PREVIEW
 
 Based on the popular https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor, the **IPEM PiHat** takes both IPEC and IPEM to another level via the Raspberry Pi.
 
@@ -14,4 +14,6 @@ IPEM Raspberry Pi PiHat ATM90E36 Energy Monitor 3D Underside
 
 
 
-The **IPEM PiHat ATM90E32 ATM90E36 IoT Power Energy Monitor SDK** contains all of the IPEM functionality, except the ESP32, and includes either the ATM90E32 or ATM90E36, then adds the ADC and DAC functionality of IPEC and IPEX.
+The **IPEM Raspberry Pi PiHat ATM90E32 ATM90E36 IoT Power Energy Monitor SDK** contains all of the IPEM functionality, except the ESP32, and includes either the ATM90E32 or ATM90E36, then adds the ADC and DAC functionality of IPEC and IPEX.   
+
+The ATM90E36 contains all of the ATM90E32 functions plus additional functionality and so will be the main release.
