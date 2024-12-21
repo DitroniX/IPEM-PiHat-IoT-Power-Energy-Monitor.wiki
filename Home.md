@@ -6,10 +6,11 @@ Based on the popular https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor, 
 
 ***SDK available - January 2025***   Please contact us for further details.
 
-![IPEM PiHat - Beta Preview](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%20Energy%20Monitor%201.2412.101%203D.png)
-IPEM Raspberry Pi PiHat ATM90E36 Energy Monitor 3D
+![DitroniX.net IPEM Raspberry Pi PiHat Power Energy Monitor Board SDK Overview](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/DitroniX.net%20IPEM%20Raspberry%20Pi%20PiHat%20Power%20Energy%20Monitor%20Board%20SDK%20Interfaces.jpg)
+
 
 ![IPEM PiHat - Beta Preview](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%20Energy%20Monitor%201.2412.101%203D%20Bottom.png)
+
 IPEM Raspberry Pi PiHat ATM90E36 Energy Monitor 3D Underside
 
 
