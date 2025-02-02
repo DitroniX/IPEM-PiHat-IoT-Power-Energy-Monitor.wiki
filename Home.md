@@ -4,7 +4,7 @@ Welcome to the IPEM Raspberry Pi PiHat IoT Power Energy Monitor wiki!
 
 Based on the popular https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor, the **IPEM PiHat** takes both IPEC and IPEM to another level via the Raspberry Pi.
 
-***SDK available - January 2025***   Please contact us for further details.
+***SDK launched on KickStarter in Jan 2025, available late Feb 2025***  
 
 ![DitroniX.net IPEM Raspberry Pi PiHat Power Energy Monitor Board SDK Overview](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/DitroniX.net%20IPEM%20Raspberry%20Pi%20PiHat%20Power%20Energy%20Monitor%20Board%20SDK%20Interfaces.jpg)
 
