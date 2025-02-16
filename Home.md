@@ -5,6 +5,10 @@
 * IPEM PiHat
 * IPEM PiHat Lite
 
+A comparison table is available [Comparison Table](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/Comparison-Table)
+
+### Foundation of the design
+
 Based on the popular https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor, the **IPEM PiHat's** takes both IPEC and IPEM to another level via the Raspberry Pi header.
 
 ### Control of both variants of the boards maybe via:
@@ -17,7 +21,8 @@ Based on the popular https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor, 
   *  etc.
 
 ### Product Release
-***This SDK launched on KickStarter in Jan 2025, available late Feb 2025***  
+***This SDK launched on [KickStarter](https://www.kickstarter.com/projects/ditronix/ipem-raspberry-pihat-iot-atm90-mains-power-energy-monitor) in Jan 2025, available late Feb 2025***  
+
 
 ### Boards
 
