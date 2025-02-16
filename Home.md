@@ -1,11 +1,11 @@
-Welcome to the IPEM PiHat Raspberry Pi IoT Power Energy Monitor wiki!
+# Welcome to the IPEM PiHat Raspberry Pi IoT Power Energy Monitor wiki!
 
-# IPEM PiHat is available in two variants:
+IPEM PiHat is available in two variants:
 
 * IPEM PiHat
 * IPEM PiHat Lite
 
-Based on the popular https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor, the **IPEM PiHat** takes both IPEC and IPEM to another level via the Raspberry Pi.
+Based on the popular https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor, the **IPEM PiHat's** takes both IPEC and IPEM to another level via the Raspberry Pi header.
 
 ***This SDK launched on KickStarter in Jan 2025, available late Feb 2025***  
 
