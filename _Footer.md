@@ -5,7 +5,7 @@ Additional information, and other technical details on this project, maybe found
 
 **Repository Folders**
 
- - **Code** *(Code examples for Raspberry Pi)*
+ - **Code** *(Code examples for Raspberry Pi, Arduino  IDE and PlatformIO)*
  -  **Datasheets and Information** *(Component Datasheets, Schematics, Board Layouts, Photos, Technical Documentation)*
  - **Certification** *(Related Repository Project or Part, Certification Information)*
 
@@ -26,7 +26,7 @@ We value our Customers, Users of our designs and STEM Communities, all over the 
 * [Supporting the STEM Projects - BuyMeACoffee](https://www.buymeacoffee.com/DitroniX)
 *  **LinkedIN**: [https://www.linkedin.com/in/g8puo/](https://www.linkedin.com/in/g8puo/)
 
-***Dave Williams, Eastbourne, UK.***
+***Dave Williams, Maidstone, UK.***
 
 Electronics Engineer | Software Developer | R&D Support | RF Engineering | Product Certification and Testing | STEM Ambassador
 
