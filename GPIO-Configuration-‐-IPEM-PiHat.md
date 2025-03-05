@@ -42,13 +42,15 @@ NB. When selecting /CS1 using the DIP switch, ensure the PCA9671 P11 port is set
 
 The **IPEM PiHat** has been designed to operate directly from the Raspberry Pi Header, and or, using the on-board PCA9671 GPIO Expander.  
 
-This configuration allows flexibility and expansion so the **IPEM PiHat** can also be optionally stacked with one, or multiple, **IPEM PiHat Lite**'s.
-
-**Note**: You cannot stack multiple **IPEM PiHat**'s, as you will get I2C devices conflicts.
-
 GPIO's maybe to, or from, the:
 * Pi Header
 * PCA9671 GPIO Expander 
+
+### Stacking
+
+The GPIO configuration allows flexibility and expansion so the **IPEM PiHat** can also be optionally stacked with one, or multiple, **IPEM PiHat Lite**'s.
+
+**Note**: You cannot stack multiple **IPEM PiHat**'s, as you will get I2C devices conflicts.
 
 ### Devices Outputs
 * ATM90E36 Energy Monitor Outputs
