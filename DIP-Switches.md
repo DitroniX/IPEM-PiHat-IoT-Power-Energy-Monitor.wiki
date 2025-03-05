@@ -1,5 +1,7 @@
 Both the **IPEM PiHat** and **IPEM PiHat Lite** boards makes use of a number of different GPIO's, both from the Pi Header and PCA9671 GPIO Expander.
 
+Configuration of the boards and interaction with the GPIO's, is made via the provided DIP switches.
+
 ## GPIO Configuration
 
 **IPEM PiHat** [GPIO Configuration](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/GPIO-Configuration-%E2%80%90-IPEM-PiHat)
@@ -9,6 +11,8 @@ Further [mapping](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monito
 
 ## DIP Switches
 
-Configuration of the boards is made via the provided DIP switches.
+In order that the board function correctly and to avoid any random configurations, it is important that the DIP switches are correctly set for your configuration.
+
+DIP switches are essentially miniature switches which you can easily set simply by sliding the switch button, OFF or ON.
 
 *Configuration details to follow*
