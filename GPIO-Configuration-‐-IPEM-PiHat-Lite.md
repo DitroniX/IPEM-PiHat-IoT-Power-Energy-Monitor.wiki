@@ -1,4 +1,4 @@
-The **IPEM PiHat** makes use of a number of different GPIO's, both from the Pi Header and PCA9671 GPIO Expander.
+The **IPEM PiHat Lite** makes use of a number of different GPIO's, both from the Pi Header and PCA9671 GPIO Expander.
 
 Further [mapping](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/IPEM-PiHat-and-IPEM-PiHat-Lite-Mapping) information
 
