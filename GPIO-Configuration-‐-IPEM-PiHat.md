@@ -35,6 +35,7 @@ The SPI bus taken from the Pi-Header is shared with onboard devices.
 	* /CS can be configured to one of the below
 		 * /CS1 (Pi Header)
 		 * PCA9671 P11
+
 NB. When selecting /CS1 using the DIP switch, ensure the PCA9671 P11 port is set to *input* (This is the default).
 
 ## GPIO General
