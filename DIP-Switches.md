@@ -18,5 +18,6 @@ DIP switches are essentially miniature switches which you can easily set simply 
 Essentially, the DIP switches are used for:
 * GPIO settings
 * [GPIO Expander I2C Address](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/PCA9671-Addressing)
+* Current Sensor Type (on each input)
 
 *Configuration details to follow*
