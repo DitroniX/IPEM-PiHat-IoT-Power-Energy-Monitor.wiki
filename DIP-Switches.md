@@ -15,4 +15,8 @@ In order that the board function correctly and to avoid any random configuration
 
 DIP switches are essentially miniature switches which you can easily set simply by sliding the switch button, OFF or ON.
 
+Essentially, the DIP switches are used for:
+* GPIO settings
+* [GPIO Expander I2C Address](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/PCA9671-Addressing)
+
 *Configuration details to follow*
