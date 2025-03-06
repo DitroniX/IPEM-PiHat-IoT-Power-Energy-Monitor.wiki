@@ -13,7 +13,12 @@ Two types of AC current measuring transformers may  be used:
 
 ### Inverted Current Flow Readings
 
-Once fitted, should you notice that the IPEM is displaying inverted import and export, then you may rotate the CT 180 degrees on the cable, or swap the AC sense input wires over.
+Once fitted, should you notice that the IPEM is displaying inverted import and export, then you may simply:
+
+* Rotate the individual CT Clamp 180 degrees on the cable (So sensing the current flow in the opposite direction)
+* Swap the AC sense input wires over (So reversing the current flow on all inputs)
+
+_Note: Swapping the AC sense input wires over WILL invert ALL Current Input readings._
 
 ## **CT Clamp**
 
