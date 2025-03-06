@@ -61,9 +61,9 @@ GPIO's maybe to, or from, the:
 	* CF3 to LED Blue [Fundamental]
 	* CF4 to LED Yellow [Harmonic]
 	* WO *Can be configured to one of the below*
-			* Manual DIL Switch Selection to GP22 (Pi Header)
-			* PCA9671 P00
-				** *Note: If Stacked Boards ONLY use PCA9671* 
+		* Manual DIL Switch Selection to GP22 (Pi Header)
+		* PCA9671 P00
+		* *Note: If Stacked Boards ONLY use PCA9671* 
 * USR_BTN to PCA9671 P07
 * USR_PAD1 to PCA9671 P05
 * USR_PAD2 to PCA9671 P06
