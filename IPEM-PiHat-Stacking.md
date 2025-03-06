@@ -11,10 +11,11 @@ The **IPEM PiHat Lite** can equally be used in its standard form (on it's own), 
 The unique design will allow up to a potential max of, as depicted in the example image.
 
 * 1 x **IPEM PiHat** + 63 x **IPEM PiHat Lite**'s
+
 or
+
 * 1 x **IPEM PiHat Lite** + 63 x **IPEM PiHat Lite**'s
-or
-* 64 x **IPEM PiHat Lite**'s
+	* 64 x **IPEM PiHat Lite**'s
 
 ![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Stacking%20Examples.jpg)
 
