@@ -20,7 +20,7 @@ Essentially, the DIP switches are used for:
 * [GPIO Expander I2C Address](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/PCA9671-Addressing)
 * Current Sensor Type (on each input)
 
-The DIP switches are shown in the below 3D examples, in 'Yellow'.  Each switch bank has four, or six, individual numbered DIP switches.
+The DIP switches are shown in the below 3D examples.  Each switch bank has four, or six, individual numbered DIP switches - highlighted in yellow.
 
 ![IPEM PiHat Preproduction 3D Render](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2501.101%20Angled%20Top%203D.png)
 ![IPEM PiHat Preproduction 3D Render](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2501.101%20Angled%20Top%203D.png)
