@@ -50,6 +50,8 @@ GPIO's maybe to, or from, the:
 
 The GPIO configuration allows flexibility and expansion so the **IPEM PiHat** can also be optionally stacked with one, or multiple, **IPEM PiHat Lite**'s.
 
+[Stacking Information](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/IPEM-PiHat-Stacking)
+
 **Note**: You cannot stack multiple **IPEM PiHat**'s, as you will get I2C devices conflicts.
 
 ### Devices Outputs
