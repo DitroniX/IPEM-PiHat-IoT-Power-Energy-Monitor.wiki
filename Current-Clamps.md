@@ -7,7 +7,11 @@ Two types of AC current measuring transformers may  be used:
  - Clip-On CT Clamps  (most popular)
  - Rogowski Current Transformers
 
-Note: DIP Switches are provide on each of the FOUR Current Transformer inputs.  This allows you to choose individually but ideally the same transformer type is recommended.
+### Input Selection
+
+[DIP Switches](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/DIP-Switches) are provide on each of the FOUR Current Transformer inputs.  This allows you to choose individually but ideally the same transformer type is recommended.
+
+### Inverted Current Flow Readings
 
 Once fitted, should you notice that the IPEM is displaying inverted import and export, then you may rotate the CT 180 degrees on the cable, or swap the AC sense input wires over.
 
