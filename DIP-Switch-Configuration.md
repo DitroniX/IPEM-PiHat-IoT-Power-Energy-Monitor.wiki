@@ -10,7 +10,7 @@ Essentially you have three areas of configuration.
 	 - If only using a single board, then you can use the default address.
 	 - [PCA9671 Addressing Information](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/PCA9671-Addressing)
  - **ATM90E36 Configuration**
-	 - Setting to the defaults to start with should be ok.
+	 - If only using a single board, setting to the defaults to start with should be ok.
  - **Current Sensor Type**  This is to set the type of Current Sensor being used
 	 - Typically set for CT Clamp, such as the YHDC SCT-013 100A-50mA.  So switch 1 and 3 ON.  2 and 4 OFF.
 	 - Remember to set switches for ALL inputs.  Typically this is the same settings on all.
