@@ -2,6 +2,8 @@ The **IPEM PiHat** makes use of a number of different GPIO's, both from the Pi H
 
 Further [mapping](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/IPEM-PiHat-and-IPEM-PiHat-Lite-Mapping) information
 
+[Interface Connections](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/Interface-Connections)
+
 ## I2C
 
 The I2C bus taken from the Pi-Header is shared with onboard devices.
@@ -81,6 +83,8 @@ The GPIO configuration allows flexibility and expansion so the **IPEM PiHat** ca
 * TMP102 /ALERT to GP21 (Pi Header)
 
 NB. When selecting DIP switch, ensure the related PCA9671  port is set to *input* (This is the default).
+
+[DIP Switches](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/DIP-Switch-Configuration)
 
 ### Devices Inputs
 			
