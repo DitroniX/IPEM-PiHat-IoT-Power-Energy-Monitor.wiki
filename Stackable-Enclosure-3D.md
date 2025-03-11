@@ -1,0 +1,17 @@
+A custom stackable and expandable 3D printable enclosure is being designed by a colleague to house a Raspberry Pi, **IPEM PiHat** and/or **IPEM PiHat Lite**'s.
+
+Various options have been looked at and explored.  This custom enclosure has gone through some CAD iterations in the process and the below is the first draft 3D print.
+
+The idea is that the Pi sits in the bottom (which is also vented), then separators are fitted to allow stacking, then a vented top is added.
+
+NB. A potential DIN rail version may be explored too, so allowing the **IPEM PiHat** and/or **IPEM PiHat Lite**'s, to be DIN mounted.
+
+Lots of other testing needs to move forwards first and so further details will follow as this enclosure progresses.  Step files will eventually be available for you to print the separate sections / components as needed.
+
+Initial Draft (Alpha) Enclosure
+
+![IPEM PiHat Enclosure Initial Draft 3D](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Stackable%20Enclosure%20DRAFT%201.jpg)
+
+![IPEM PiHat Enclosure Initial Draft 3D](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Stackable%20Enclosure%20DRAFT%202.jpg)
+
+![IPEM PiHat Enclosure Initial Draft 3D](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Stackable%20Enclosure%20DRAFT%203.jpg)
