@@ -1,2 +1,5 @@
 # PCA9671 Addressing DIL Switch Settings
+
+The PCA9671 Address is selected using [DIL Switches](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/DIP-Switch-Configuration)
+
 ![PCA9671 Addressing DIL Switch Settings](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/PCA9671%20Addressing%20DIL%20Switch%20Settings.jpg)
