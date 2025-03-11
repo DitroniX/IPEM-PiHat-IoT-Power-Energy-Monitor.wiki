@@ -16,10 +16,10 @@ Essentially you have three areas of configuration.
 	 - Remember to set switches for ALL inputs.  Typically this is the same settings on all.
 	 
 
-IPEM PiHat Devices
+### IPEM PiHat Devices
 ![IPEM PiHat Devices](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Layout%20Topology%20-%20DIP%20Switches.jpg)
 
 
-IPEM PiHat Lite Devices
+### IPEM PiHat Lite Devices
 ![IPEM PiHat Lite Devices](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Lite%20Layout%20Topology%20-%20DIP%20Switches.jpg)
 
