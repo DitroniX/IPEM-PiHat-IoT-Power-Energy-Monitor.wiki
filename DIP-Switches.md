@@ -26,7 +26,7 @@ Essentially, the DIP switches are used for:
 
 The DIP switches are shown in the below examples.  Each switch bank has four, or six, individual numbered DIP switches - highlighted in yellow.
 
-Full configuration information can be found [here.](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/DIP-Switch-Configuration)
+Full DIP Switch Configuration information can be found [here.](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/DIP-Switch-Configuration)
 
 ### IPEM PiHat DIP Switch Configuration
 ![IPEM PiHat DIP Switch Configuration](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Layout%20Topology%20-%20DIP%20Switches.jpg)
