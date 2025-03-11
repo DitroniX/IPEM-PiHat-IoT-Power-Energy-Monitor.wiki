@@ -9,6 +9,10 @@ Configuration of the boards and interaction with the GPIO's, is made via the pro
 
 Further [mapping](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/IPEM-PiHat-and-IPEM-PiHat-Lite-Mapping) information
 
+## DIP Switch Configuration
+
+[Configuration details and information](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/DIP-Switch-Configuration)
+
 ## DIP Switches
 
 In order that the board function correctly and to avoid any random configurations, it is important that the DIP switches are correctly set for your configuration.
@@ -25,6 +29,4 @@ The DIP switches are shown in the below 3D examples.  Each switch bank has four,
 ![IPEM PiHat Preproduction 3D Render](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2501.101%20Angled%20Top%203D.png)
 ![IPEM PiHat Preproduction 3D Render](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2501.101%20Angled%20Top%203D.png)
 
-## DIP Switch Configuration
 
-[Configuration details and information](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/DIP-Switch-Configuration)
