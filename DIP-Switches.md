@@ -27,4 +27,4 @@ The DIP switches are shown in the below 3D examples.  Each switch bank has four,
 
 ## DIP Switch Configuration
 
-*Configuration details and information to follow*
+[Configuration details and information](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/DIP-Switch-Configuration)
