@@ -13,11 +13,11 @@ The I2C bus taken from the Pi-Header is shared with onboard devices.
 * SCL GP03 (Pin 5)
 
 ### Devices
-* DS3231 RTC (Address 0x68)
-* TMP102 Temperature Sensor (Address 0x4A)
-* ADS1115 ADC (Address 0x4B)
-* MCP4720 DAC (Address 0x60)
-* 24C64 EEPROM (Address 0x55)
+* [DS3231](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/DS3231-RTC)RTC (Address 0x68)
+* [TMP102](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/TMP102-Temperature-Sensor)Temperature Sensor (Address 0x4A)
+* [ADS1115](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/ADS1115-ADC) ADC (Address 0x4B)
+* [MCP4728](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/MCP4728-DAC)DAC (Address 0x60)
+* [24C64](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/24C64-EEPROM)EEPROM (Address 0x55)
 * PCA9671 GPIO Expander ([Addresses](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/PCA9671-Addressing))
 	* Default address with all switches off is 0x20
 
