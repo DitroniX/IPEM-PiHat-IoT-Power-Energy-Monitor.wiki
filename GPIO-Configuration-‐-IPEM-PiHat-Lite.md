@@ -12,6 +12,9 @@ The I2C bus taken from the Pi-Header is shared with onboard devices.
 
 ### Devices
 * PCA9671 GPIO Expander ([Addresses](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/PCA9671-Addressing))
+	* Default address with all switches off is 0x20
+
+![I2C Scan](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Lite%20-%20Default%20I2C%20Scan.png)
 
 ## SPI
 
