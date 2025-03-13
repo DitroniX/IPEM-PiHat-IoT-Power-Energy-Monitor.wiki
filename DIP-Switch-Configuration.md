@@ -34,7 +34,7 @@ Essentially you have three areas of configuration.
 
 ### DIP Defaults for Local
 
-If you have a single **IPEM PiHat** and **IPEM PiHat Lite** connected to the Raspberry Pi or other MCU, the below are the default DIP switch settings.
+If you have a single **IPEM PiHat** OR **IPEM PiHat Lite** connected to the Raspberry Pi or other MCU, the below are the default DIP switch settings.
 
 These:
 * Set the SPI to Pi Header
@@ -42,7 +42,7 @@ These:
 * Set All Current Inputs to CT Clamp
 * Set Power Modes to Normal
 
-Red = ON
+Red = ON (Slide Switch).
 Same settings are used for BOTH boards.
 
 IPEM PiHat - Local SPI
