@@ -8,7 +8,7 @@ The **IPEM PiHat** and **IPEM PiHat Lite** includes a NXP Semicon PCA9671 GPIO E
 * Each I/O Drive up to 30mA
 * Overall Maximum of 400mA Total Sink (Across all 16 I/O's).
 * I2C Commands
-* Supported by Various Libraries
+* Supported by Various Libraries (including MCP23017)
 
 ### Datasheet
 
