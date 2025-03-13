@@ -37,17 +37,21 @@ Control of the PCA9671 is via I2C.  The default address is 0x20 (all DIP switche
 
 Simple commands can be easily achieved from the command line, or Terminal.
 
-_Note: This commands are Work in Progress_
+_Note: This commands are Work in Progress and are subject to be updated. E&OE_
 
 Examples:
 * sudo i2cset -y 1 0x20 0x00 0xFF
 	* All Inputs (Bank A)
-* sudo i2cset -y 1 0x20 0x10 0x00
+* sudo i2cset -y 1 0x20 0x10 0xFF
 	* All Inputs (Bank B)
 * sudo i2cset -y 1 0x20 0x10 0xFF
 	* All Outputs (Bank B)
 * sudo i2cset -y 1 0x20 0x04 0x00 
 	* All Off
+* sudo i2cset-y 1 0x20 0x12 0xFF 
+	* All LOW (Bank A)
+* sudo i2cset-y 1 0x20 0x13 0xFF
+	* All LOW (Bank B)
 * sudo i2cset -y 1 0x20 0x14 0x00 
 	* All Off
 
