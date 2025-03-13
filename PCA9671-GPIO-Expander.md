@@ -16,7 +16,7 @@ The **IPEM PiHat** and **IPEM PiHat Lite** includes a NXP Semicon PCA9671 GPIO E
 
 ### PCA9671 Pin Mapping
 
-[Pin Mappring](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/IPEM-PiHat-and-IPEM-PiHat-Lite-Mapping)
+[Pin Mapping](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/IPEM-PiHat-and-IPEM-PiHat-Lite-Mapping)
 
 ### I2C Addressing
 
