@@ -1,0 +1,64 @@
+The **IPEM PiHat** and **IPEM PiHat Lite** includes a NXP Semicon PCA9671 GPIO Expander
+
+*Preliminary Information*
+
+* Part Number: PCA9671BS,118 (HVQFN-24-EP(4x4))
+* 16 bit I/O GPIO Expander (Quasi-bidirectional Port)
+* 64 I2C Addresses
+* Each I/O Drive up to 30mA
+* Overall Maximum of 400mA Total Sink (Across all 16 I/O's).
+* I2C Commands
+* Supported by Various Libraries
+
+### Datasheet
+
+[PCA9671 Datasheet](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/PCA9671%20Datasheet.pdf)
+
+### PCA9671 Pin Mapping
+
+[Pin Mappring](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/IPEM-PiHat-and-IPEM-PiHat-Lite-Mapping)
+
+### I2C Addressing
+
+Configuration of the I2C address is via DIP switches.  Further details:
+
+[DIP Switch Configuration](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/DIP-Switch-Configuration)
+
+[PCA9671 Addressing](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/PCA9671-Addressing)
+
+Control of the PCA9671 is via I2C.  The default address is 0x20 (all DIP switches OFF)
+
+![I2C Scan](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20-%20Default%20I2C%20Scan.png)
+
+
+### I2C
+
+### Command Line
+
+Simple commands can be easily achieved from the command line, or Terminal.
+
+_Note: This commands are Work in Progress_
+
+Examples:
+* sudo i2cset -y 1 0x20 0x00 0xFF
+	* All Inputs (Bank A)
+* sudo i2cset -y 1 0x20 0x10 0x00
+	* All Inputs (Bank B)
+* sudo i2cset -y 1 0x20 0x10 0xFF
+	* All Outputs (Bank B)
+* sudo i2cset -y 1 0x20 0x04 0x00 
+	* All Off
+* sudo i2cset -y 1 0x20 0x14 0x00 
+	* All Off
+
+See Page 12 of the Datasheet for Other Register Addresses which are not shown in the PCA9671 Datasheet.
+[MCP23017 Datasheet](https://ww1.microchip.com/downloads/en/devicedoc/20001952c.pdf)
+
+Other
+* sudo i2cdetect -y 1
+	* Display I2C addresses
+
+
+
+
+
