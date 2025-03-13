@@ -32,3 +32,28 @@ Essentially you have three areas of configuration.
 ### IPEM PiHat Lite DIP Switch Configuration
 ![IPEM PiHat Lite DIP Switch Configuration](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Lite%20Layout%20Topology%20-%20DIP%20Switches.jpg)
 
+### DIP Defaults for Local
+
+If you have a single **IPEM PiHat** and **IPEM PiHat Lite** connected to the Raspberry Pi or other MCU, the below are the default DIP switch settings.
+
+These:
+* Set the SPI to Pi Header
+* Set Normal SPI Mode
+* Set All Current Inputs to CT Clamp
+* Set Power Modes to Normal
+
+Red = ON
+Same settings are used for BOTH boards.
+
+IPEM PiHat - Local SPI
+![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Layout%20DIP%20Defaults%20for%20Local.jpg)
+
+![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Layout%20DIP%20Defaults%20for%20Local%20-%20Close%20Up.jpg)
+
+IPEM PiHat Lite - Local SPI
+![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Lite%20Layout%20DIP%20Defaults%20for%20Local.jpg)
+
+![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Lite%20Layout%20DIP%20Defaults%20for%20Local%20-%20Close%20Up.jpg)
+
+
+
