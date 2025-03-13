@@ -30,9 +30,6 @@ Control of the PCA9671 is via I2C.  The default address is 0x20 (all DIP switche
 
 ![I2C Scan](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20-%20Default%20I2C%20Scan.png)
 
-
-### I2C
-
 ### Command Line
 
 Simple commands can be easily achieved from the command line, or Terminal.
