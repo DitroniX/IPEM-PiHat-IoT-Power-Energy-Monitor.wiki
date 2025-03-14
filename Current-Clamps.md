@@ -4,8 +4,8 @@ The updated IPEM PiHat and IPEM PiHat Lite production design, now allows for eit
 
 Two types of AC current measuring transformers may  be used:
 
- - Clip-On CT Clamps  (most popular)
- - Rogowski Current Transformers
+ - Clip-On CT Clamps  (Most popular and Normal Use)
+ - Rogowski Current Transformers (For very high currents typically 100's of Amperes)
 
 ### Input Selection
 
@@ -37,6 +37,8 @@ Simply plug the CT clamp(s) into the board and clip over a mains tail cable.
 ## **Rogowski Current Transformer**
 
 **Rogowski Current Transformer PA3202NL from Pulse Electronics**
+
+These current transformers are typically for high currents and not normally for every day use.
 
 **Part# PA3202NL** 
 
