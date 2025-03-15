@@ -6,7 +6,7 @@ The **IPEM PiHat** and **IPEM PiHat Lite** includes a NXP Semicon PCA9671 GPIO E
 * 16 bit I/O GPIO Expander (Quasi-bidirectional Port)
 * 64 I2C Addresses
 * Each I/O Drive up to 30mA
-* Drop in upgrade for the PCF8575.  Same libraries.
+* Drop in upgrade for the PCF8575 or MCP23017.  Same libraries.
 * Overall Maximum of 400mA Total Sink (Across all 16 I/O's).
 * I2C Commands
 * Supported by Various Libraries (including MCP23017)
