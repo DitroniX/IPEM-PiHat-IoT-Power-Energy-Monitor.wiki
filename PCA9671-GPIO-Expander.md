@@ -6,21 +6,28 @@ The **IPEM PiHat** and **IPEM PiHat Lite** includes a NXP Semicon PCA9671 GPIO E
 * 16 bit I/O GPIO Expander (Quasi-bidirectional Port)
 * 64 I2C Addresses
 * Each I/O Drive up to 30mA
-* Drop in upgrade for the PCF8575 or MCP23017.  Same libraries.
+* Drop in upgrade for the PCF8575 or MCP23017.  Similar libraries.
 	* PCA9671 does not include the Configurable Interrupt Output Pins
 * Overall Maximum of 400mA Total Sink (Across all 16 I/O's).
 * I2C Commands
 * Supported by Various Libraries 
-	* MCP23017 (https://github.com/RobTillaart/MCP23017_RT)
-		* Works well but is restricted to addresses 0x20 to 0x27
-	* PCF8575 (https://github.com/RobTillaart/PCF8575)
-		* Works well but is restricted to addresses 0x20 to 0x27
 	* PCA9671 (https://github.com/RobTillaart/PCA9671)
 		* Work in progress
+	* PCF8575 (https://github.com/RobTillaart/PCF8575)
+		* Works well but is restricted to addresses 0x20 to 0x27
+	* MCP23017 (https://github.com/RobTillaart/MCP23017_RT)
+		* Works well but is restricted to addresses 0x20 to 0x27
 
-### Datasheet
+### Datasheets
 
 [PCA9671 Datasheet](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/PCA9671%20Datasheet.pdf)
+[PCA9671 Datasheet](https://www.nxp.com/docs/en/data-sheet/PCA9671.pdf
+[PCF8575 Datasheet](https://www.nxp.com/docs/en/data-sheet/PCF8575.pdf)
+[MCP23017 Datasheet](https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23017-Data-Sheet-DS20001952.pdf)
+
+Default PCA9671
+
+![Default PCA9671](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/PCA9671%20GPIO%20Expander%20Defaults.jpg)
 
 ### PCA9671 Pin Mapping
 
