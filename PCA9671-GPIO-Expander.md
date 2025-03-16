@@ -7,9 +7,16 @@ The **IPEM PiHat** and **IPEM PiHat Lite** includes a NXP Semicon PCA9671 GPIO E
 * 64 I2C Addresses
 * Each I/O Drive up to 30mA
 * Drop in upgrade for the PCF8575 or MCP23017.  Same libraries.
+	* PCA9671 does not include the Configurable Interrupt Output Pins
 * Overall Maximum of 400mA Total Sink (Across all 16 I/O's).
 * I2C Commands
-* Supported by Various Libraries (including MCP23017)
+* Supported by Various Libraries 
+	* MCP23017 (https://github.com/RobTillaart/MCP23017_RT)
+		* Works well but is restricted to addresses 0x20 to 0x27
+	* PCF8575 (https://github.com/RobTillaart/PCF8575)
+		* Works well but is restricted to addresses 0x20 to 0x27
+	* PCA9671 (https://github.com/RobTillaart/PCA9671)
+		* Work in progress
 
 ### Datasheet
 
