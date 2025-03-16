@@ -21,11 +21,14 @@ The **IPEM PiHat** and **IPEM PiHat Lite** includes a NXP Semicon PCA9671 GPIO E
 ### Datasheets
 
 [PCA9671 Datasheet](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/PCA9671%20Datasheet.pdf)
-[PCA9671 Datasheet](https://www.nxp.com/docs/en/data-sheet/PCA9671.pdf
+
+[PCA9671 Datasheet](https://www.nxp.com/docs/en/data-sheet/PCA9671.pdf)
+
 [PCF8575 Datasheet](https://www.nxp.com/docs/en/data-sheet/PCF8575.pdf)
+
 [MCP23017 Datasheet](https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23017-Data-Sheet-DS20001952.pdf)
 
-Default PCA9671
+Default PCA9671 Pin States (WIP)
 
 ![Default PCA9671](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/PCA9671%20GPIO%20Expander%20Defaults.jpg)
 
