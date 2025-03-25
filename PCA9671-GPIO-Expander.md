@@ -12,11 +12,11 @@ The **IPEM PiHat** and **IPEM PiHat Lite** includes a NXP Semicon PCA9671 GPIO E
 * I2C Commands
 * Supported by Various Libraries 
 	* PCA9671 (https://github.com/RobTillaart/PCA9671)
-		* Work in progress
+		* Development, Useable (Work in progress)
 	* PCF8575 (https://github.com/RobTillaart/PCF8575)
-		* Works well but is restricted to addresses 0x20 to 0x27
+		* Works but is restricted to addresses 0x20 to 0x27
 	* MCP23017 (https://github.com/RobTillaart/MCP23017_RT)
-		* Works well but is restricted to addresses 0x20 to 0x27
+		* Works but is restricted to addresses 0x20 to 0x27
 
 ### Datasheets
 
