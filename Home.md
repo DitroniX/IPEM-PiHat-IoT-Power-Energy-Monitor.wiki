@@ -24,6 +24,18 @@ Based on the popular https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor, 
   *  NXP Series
   *  etc.
 
+### Configuration
+It is important to set the boards configuration, which is mainly via the 3 banks of DIP Switches.
+
+ - [PCA9671 I2C Address.](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/PCA9671-Addressing)   Default is 0x20 when all switches are OFF
+ - [ATM Configuration](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/DIP-Switch-Configuration)  You can configure for Pi Header control, or via the PCA9671 GPIO Expander
+ - [Current Monitoring Inputs](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/DIP-Switch-Configuration) You can configure for YHDC CT Clamp, or Rogowski CT.  YHDC CT Clamps are the popular option.
+
+This configuration is more important when [stacking](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/IPEM-PiHat-Stacking) the boards, as the PCA9671 I2C Addresses must be different for each board.  
+
+The primary control is the ATM90E36 Chip Select (ATM_/CS), which is used by the SPI communications bus.   Also see the local SPI switches which would normally be OFF when being controlled via the PCA9671 GPIO Expander.
+
+
 ### Changes from Beta to Preproduction
 
 -   Improved layout
@@ -37,15 +49,15 @@ Based on the popular https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor, 
 
 You can see the two boards and get an update on my [YouTube Update](https://www.youtube.com/watch?v=YpOppCA2oIU&ab_channel=DitroniX)
 
-### Boards
+### Boards (Green PreProduction - Blue Production)
 
-## IPEM PiHat - PreProduction
+## IPEM PiHat
 
 ![IPEM PiHat - PreProduction](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%201.2502.102%20PreProd.jpg)
 
 ![IPEM PiHat - PreProduction](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%201.2502.102%20PreProd%20BTM.jpg)
 
-## IPEM PiHat Lite - PreProduction
+## IPEM PiHat Lite 
 
 ![IPEM PiHat Lite - PreProduction](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Lite%201.2502.102%20PreProd.jpg)
 
