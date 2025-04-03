@@ -17,6 +17,8 @@ or
 * 1 x **IPEM PiHat Lite** + 63 x **IPEM PiHat Lite**'s
 	* 64 x **IPEM PiHat Lite**'s
 
+![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Stacked%20-%20Testing.JPG)
+
 ![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Stacking%20Examples.jpg)
 
 ## Stacking Configuration
