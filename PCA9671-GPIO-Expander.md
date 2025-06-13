@@ -117,7 +117,7 @@ P11 Low = 0X01 = 0000 0001
 	Wire.write(0x01);
 	Wire.endTransmission();
 
-**Pull /CS High and leave ATM DMA Low (Chip Select = P11 Low = 0x03 = 0000 0011)** 
+**Pull /CS High and leave ATM DMA Low (Chip Select = P11 High = 0x03 = 0000 0011)** 
 
 	Wire.beginTransmission(PCA_Address);
 	Wire.write(0xFF);
