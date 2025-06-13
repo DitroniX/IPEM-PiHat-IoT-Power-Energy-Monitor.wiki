@@ -37,6 +37,10 @@ Configuration of the I2C address is via DIP switches.  Further details:
 
 Control of the PCA9671 is via I2C.  The default address is 0x20 (all DIP switches OFF)
 
+**Display I2C addresses**	
+	 
+	sudo i2cdetect -y 1
+
 ![I2C Scan](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20-%20Default%20I2C%20Scan.png)
 ### Registers
 
@@ -51,31 +55,45 @@ After Power Up all the I/O's are set HIGH, all of them could be used as inputs.
 
 **Port 0 = Default 0XFF = 1111 1111**
 
-P00 = H = ATM WO = IN
-P01 = H = ATM IRQ0 = IN
-P02 = H = ATM IRQ1 = IN
-P03 = H = ATM PM0 = OUT 
-P04 = H = ATM PM1 = OUT 
-P05 = H = USER P1 = IN
-P06 = H = USER P2 = IN
-P07 = H = USER Tactile Button = IN
+	P00 = H = ATM WO = IN
+
+	P01 = H = ATM IRQ0 = IN
+
+	P02 = H = ATM IRQ1 = IN
+
+	P03 = H = ATM PM0 = OUT 
+
+	P04 = H = ATM PM1 = OUT 
+
+	P05 = H = USER P1 = IN
+
+	P06 = H = USER P2 = IN
+
+	P07 = H = USER Tactile Button = IN
 
 **Port 1 = Default 0X03 = 0000 0011**
 
-P10 = H = ATM /Reset = OUT
-P11 = H = ATM /Chip Select = OUT
-P12 = L = ATM DMA = OUT
-P13 = L = LED BLue = OUT
-P14 = L = LED Red = OUT
-P15 = L = LED Green = OUT
-P16 = L = RLY 1 = OUT (only IPEM PiHat)
-P17 = L = RLY 2 = OUT (only IPEM PiHat)
+	P10 = H = ATM /Reset = OUT
+
+	P11 = H = ATM /Chip Select = OUT
+
+	P12 = L = ATM DMA = OUT
+
+	P13 = L = LED Blue = OUT
+
+	P14 = L = LED Red = OUT
+
+	P15 = L = LED Green = OUT
+
+	P16 = L = RLY 1 = OUT (only IPEM PiHat)
+
+	P17 = L = RLY 2 = OUT (only IPEM PiHat)
 
 **Chip Select** 
 
 P11 Low = 0X01 = 0000 0001
 
-### I2C Commands 
+### I2C Commands (Arduino)
 
 **Force Raw Pin State Reset - Inputs with Weak Pull-Ups**
 
@@ -106,7 +124,7 @@ P11 Low = 0X01 = 0000 0001
 	Wire.write(0x03);
 	Wire.endTransmission();
 
-### Command Line
+### Command Line (Raspberry Pi)
 
 Simple commands can be easily achieved from the command line, or Terminal.
 
@@ -131,10 +149,6 @@ Examples:
 See Page 12 of the Datasheet for Other Register Addresses which are not shown in the PCA9671 Datasheet.
 [MCP23017 Datasheet](https://ww1.microchip.com/downloads/en/devicedoc/20001952c.pdf)
 
-Other
-
-* sudo i2cdetect -y 1
-	* Display I2C addresses
 
 ### Datasheets
 
