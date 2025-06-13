@@ -1,7 +1,5 @@
 The **IPEM PiHat** and **IPEM PiHat Lite** includes a NXP Semicon PCA9671 GPIO Expander
 
-*Preliminary Information*
-
 * Part Number: PCA9671BS,118 (HVQFN-24-EP(4x4))
 * 16 bit I/O GPIO Expander (Quasi-bidirectional Port)
 * 64 I2C Addresses
@@ -12,21 +10,14 @@ The **IPEM PiHat** and **IPEM PiHat Lite** includes a NXP Semicon PCA9671 GPIO E
 * I2C Commands
 * Supported by Various Libraries 
 	* PCA9671 (https://github.com/RobTillaart/PCA9671)
-		* Development, Useable (Work in progress)
+		* Works well.
 	* PCF8575 (https://github.com/RobTillaart/PCF8575)
 		* Works but is restricted to addresses 0x20 to 0x27
 	* MCP23017 (https://github.com/RobTillaart/MCP23017_RT)
 		* Works but is restricted to addresses 0x20 to 0x27
 
-### Datasheets
 
-[PCA9671 Datasheet](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/PCA9671%20Datasheet.pdf)
 
-[PCA9671 Datasheet](https://www.nxp.com/docs/en/data-sheet/PCA9671.pdf)
-
-[PCF8575 Datasheet](https://www.nxp.com/docs/en/data-sheet/PCF8575.pdf)
-
-[MCP23017 Datasheet](https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23017-Data-Sheet-DS20001952.pdf)
 
 ### Default PCA9671 Pin States (WIP)
 
@@ -47,6 +38,73 @@ Configuration of the I2C address is via DIP switches.  Further details:
 Control of the PCA9671 is via I2C.  The default address is 0x20 (all DIP switches OFF)
 
 ![I2C Scan](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20-%20Default%20I2C%20Scan.png)
+### Registers
+
+IPEM PiHat and IPEM PiHat Lite PCA9671 GPIO Ports - Default Settings:
+
+| P07 | P06 | P05 | P04 P03|P02 | P01 | P00 | - | P17 | P16 | P15 | P14 | P13 | P12 | P11 | P10 | 
+
+After Power Up all the I/O's are set HIGH, all of them could be used as inputs.
+
+ - First data byte in every pair refers to Port 0 (P07 to P00)
+ - Second data byte in every pair refers to Port 1 (P17 to P10)
+
+**Port 0 = Default 0XFF = 1111 1111**
+
+P00 = H = ATM WO = IN
+P01 = H = ATM IRQ0 = IN
+P02 = H = ATM IRQ1 = IN
+P03 = H = ATM PM0 = OUT 
+P04 = H = ATM PM1 = OUT 
+P05 = H = USER P1 = IN
+P06 = H = USER P2 = IN
+P07 = H = USER Tactile Button = IN
+
+**Port 1 = Default 0X03 = 0000 0011**
+
+P10 = H = ATM /Reset = OUT
+P11 = H = ATM /Chip Select = OUT
+P12 = L = ATM DMA = OUT
+P13 = L = LED BLue = OUT
+P14 = L = LED Red = OUT
+P15 = L = LED Green = OUT
+P16 = L = RLY 1 = OUT (only IPEM PiHat)
+P17 = L = RLY 2 = OUT (only IPEM PiHat)
+
+**Chip Select** 
+
+P11 Low = 0X01 = 0000 0001
+
+### I2C Commands 
+
+**Force Raw Pin State Reset - Inputs with Weak Pull-Ups**
+
+	Serial.println("PCA9671 Full Software Reset with Pull Ups");
+	Wire.beginTransmission(PCA_Address);
+	Wire.write(0xFF);
+	Wire.write(0xFF);
+	Wire.endTransmission();
+
+**Set Default IPEM PiHat > ATM DMA Low = 0X03 = 0000 0011**
+
+	Wire.beginTransmission(PCA_Address);
+	Wire.write(0xFF);
+	Wire.write(0x03);
+	Wire.endTransmission();
+
+**Pull /CS Low and leave ATM DMA Low (Chip Select = P11 Low = 0x01 = 0000 0001)**
+
+	Wire.beginTransmission(PCA_Address);
+	Wire.write(0xFF);
+	Wire.write(0x01);
+	Wire.endTransmission();
+
+**Pull /CS High and leave ATM DMA Low (Chip Select = P11 Low = 0x03 = 0000 0011)** 
+
+	Wire.beginTransmission(PCA_Address);
+	Wire.write(0xFF);
+	Wire.write(0x03);
+	Wire.endTransmission();
 
 ### Command Line
 
@@ -74,10 +132,19 @@ See Page 12 of the Datasheet for Other Register Addresses which are not shown in
 [MCP23017 Datasheet](https://ww1.microchip.com/downloads/en/devicedoc/20001952c.pdf)
 
 Other
+
 * sudo i2cdetect -y 1
 	* Display I2C addresses
 
+### Datasheets
 
+[PCA9671 Datasheet](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/PCA9671%20Datasheet.pdf)
+
+[PCA9671 Datasheet](https://www.nxp.com/docs/en/data-sheet/PCA9671.pdf)
+
+[PCF8575 Datasheet](https://www.nxp.com/docs/en/data-sheet/PCF8575.pdf)
+
+[MCP23017 Datasheet](https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23017-Data-Sheet-DS20001952.pdf)
 
 
 
