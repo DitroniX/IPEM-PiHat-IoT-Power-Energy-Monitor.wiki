@@ -27,6 +27,8 @@ The SPI bus taken from the Pi-Header is shared with onboard devices.
 * /CS0 GP8 (Pin 24)
 * /CS1 GP7 (Pin 26)
 
+![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Header%20GPIOs.jpg)
+
 ### Devices
 * ATM90E36 Energy Monitor 
 	* MOSI, MISO, SCLK
