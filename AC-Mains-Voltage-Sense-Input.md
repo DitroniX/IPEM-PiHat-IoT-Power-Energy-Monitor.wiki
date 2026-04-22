@@ -42,6 +42,8 @@ This is the typical house or office, where you have a single phase supply.
 
 In this 'mode' the board is able to monitor three separate circuits, all on the same phase.  An example is the house, inverter and garage.
 
+![Single Phase](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20-%20Single%20Phase%20Jumpers.png)
+
 ### **Connections**
 
 When using single phase mode, you MUST connect/ short, inputs 1, 2, and 3 together.  This then allows the same AC main Sinewave across all inputs.
@@ -61,6 +63,8 @@ For split phase to be correctly measured, you will need to use the [DIP Switches
 Two, low voltage transformers will be required for split phase, one on each input.
 
 In this instance, ONLY inputs 1 and 3 are used.  This applies to both low voltage AC signal connections and current transformer inputs.
+
+
 
 ## Three Phase
 
