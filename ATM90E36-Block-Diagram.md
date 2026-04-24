@@ -1,0 +1,1 @@
+![ATM90E36 Block Diagram](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/ATM90E36A%20Block%20Diagram.png)
