@@ -6,6 +6,14 @@ In testing, the **IPEM PiHat** and **IPEM PiHat Lite** are connected to both a R
 
 The initial reason for this was that the FLIX firmware was already used for the IPEM boards, and FLEX for EPEM.  So, it seemed a good idea to also test the PiHat version of the boards, using an ESP based board.
 
+## Test Jig Using ESPuno Pi Zero
+![IPEM PiHat - Test Jig using Espuno Pi Zero.](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20-%20Test%20Jig%20using%20Espuno%20Pi%20Zero..jpg)
+
+![IPEM PiHat with ESPUno Pi Zero - Being Tested](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20with%20ESPUno%20Pi%20Zero%20-%20Being%20Tested.jpg)
+
+## Remember to Solder the Pi Header!
+![IPEM PiHat - Remember to SOLDER the Pi Header!](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20-%20Remember%20to%20SOLDER%20the%20Pi%20Header!.png)
+
 #### IPEM PiHat with Display
 
 ![IPEM PiHat with ESPUno Pi Zero - Being Tested](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20with%20Display.jpg)
