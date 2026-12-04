@@ -107,6 +107,6 @@ A comparison table is available [Comparison Table](https://github.com/DitroniX/I
 
 Details and photos to follow.
 
-You will need to provide a CT Current Clamp. Ideally a YHDC SCT-013-000.  A Rogowski Current Transformer maybe used for very high currents or specialist measurements.
+You will need to provide a CT Current Clamp. Ideally a YHDC SCT-013-000.  A Rogowski Current Transformer may be used for very high currents or specialist measurements.
 
 All test code is OPEN SOURCE and although is is not intended for real world use, it may be freely used, or modified as needed. It is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.

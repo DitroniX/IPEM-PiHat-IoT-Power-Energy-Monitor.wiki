@@ -1,4 +1,4 @@
-As an alternative to the Raspberry Pi, another option of using an ESP based board maybe used.
+As an alternative to the Raspberry Pi, another option of using an ESP based board may be used.
 
 ## Board Options
 
