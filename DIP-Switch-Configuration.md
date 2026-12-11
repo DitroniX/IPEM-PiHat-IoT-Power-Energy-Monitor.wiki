@@ -21,7 +21,7 @@ Essentially you have three areas or banks,  of configuration.
 *  **Default is 0x20 when all switches are OFF**
 *  If only using a single board, then you can use the default address.
 *  The addressing has three banks A, B and C.  Each bank has four switches, so 16 settings on each switch.
-*  [PCA9671 Addressing Information](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/PCA9671-Addressing)
+*  [PCA9671 Addressing Information](https://ditronix.github.io/projects/ipem-pihat/PCA9671-Addressing.html)
 
 ## **2) ATM90E36 Configuration**
 
@@ -58,7 +58,7 @@ Further information on Power Modes can be found in the [datasheet](https://githu
 
 This is to set the type of Current Sensor being used.
 
- [Current Sensor Examples](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/Current-Clamps)
+ [Current Sensor Examples](https://ditronix.github.io/projects/ipem-pihat/Current-Clamps.html)
 
  - CT Current Clamp - Example YHDC SCT-013 100A-50mA *(Most popular)*
  - Rogowski Current Transformer - Example PA3202NL
@@ -69,7 +69,7 @@ Remember to set switches for ALL individual inputs.  Typically this is the same 
 
 # Stacking
 	 
-This DIP Switch configuration is more important when [stacking](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/IPEM-PiHat-Stacking) the boards, as the PCA9671 I2C Addresses must be different for each board, so allowing the host firmware/software to control individual boards.
+This DIP Switch configuration is more important when [stacking](https://ditronix.github.io/projects/ipem-pihat/IPEM-PiHat-Stacking.html) the boards, as the PCA9671 I2C Addresses must be different for each board, so allowing the host firmware/software to control individual boards.
 
 # SPI
 The primary control is the ATM90E36 Chip Select (ATM_/CS), which is used by the SPI communications bus.   Also see the local SPI switches which would normally be OFF when being controlled via the PCA9671 GPIO Expander.

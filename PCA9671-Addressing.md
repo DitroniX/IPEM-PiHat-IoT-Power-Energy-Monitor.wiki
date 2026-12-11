@@ -1,6 +1,6 @@
 # PCA9671 Addressing DIL Switch Settings
 
-The PCA9671 Address is selected using [DIL Switches](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/DIP-Switch-Configuration)
+The PCA9671 Address is selected using [DIL Switches](https://ditronix.github.io/projects/ipem-pihat/DIP-Switch-Configuration.html)
 
 Default PCA9671 address with all switches off is 0x20
 

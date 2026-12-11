@@ -1,6 +1,6 @@
 The **IPEM PiHat Lite** makes use of a number of different GPIO's, both from the Pi Header and PCA9671 GPIO Expander.
 
-Further [mapping](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/IPEM-PiHat-and-IPEM-PiHat-Lite-Mapping) information
+Further [mapping](https://ditronix.github.io/projects/ipem-pihat/IPEM-PiHat-and-IPEM-PiHat-Lite-Mapping.html) information
 
 ## I2C
 
@@ -11,7 +11,7 @@ The I2C bus taken from the Pi-Header is shared with onboard devices.
 * SCL GP03 (Pin 5)
 
 ### Devices
-* PCA9671 GPIO Expander ([Addresses](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/PCA9671-Addressing))
+* PCA9671 GPIO Expander ([Addresses](https://ditronix.github.io/projects/ipem-pihat/PCA9671-Addressing.html))
 	* Default address with all switches off is 0x20
 
 ![I2C Scan](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Lite%20-%20Default%20I2C%20Scan.png)
@@ -52,7 +52,7 @@ GPIO's maybe to, or from, the:
 
 The GPIO configuration allows flexibility and expansion so the **IPEM PiHat** can also be optionally stacked with one, or multiple, **IPEM PiHat Lite**'s.
 
-[Stacking Information](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/IPEM-PiHat-Stacking)
+[Stacking Information](https://ditronix.github.io/projects/ipem-pihat/IPEM-PiHat-Stacking.html)
 
 **Note**: You cannot stack multiple **IPEM PiHat**'s, as you will get I2C devices conflicts.
 

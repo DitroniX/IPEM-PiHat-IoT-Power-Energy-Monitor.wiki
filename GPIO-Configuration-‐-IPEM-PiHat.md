@@ -1,8 +1,8 @@
 The **IPEM PiHat** makes use of a number of different GPIO's, both from the Pi Header and PCA9671 GPIO Expander.
 
-Further [mapping](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/IPEM-PiHat-and-IPEM-PiHat-Lite-Mapping) information
+Further [mapping](https://ditronix.github.io/projects/ipem-pihat/IPEM-PiHat-and-IPEM-PiHat-Lite-Mapping.html) information
 
-[Interface Connections](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/Interface-Connections)
+[Interface Connections](https://ditronix.github.io/projects/ipem-pihat/Interface-Connections.html)
 
 ## I2C
 
@@ -13,12 +13,12 @@ The I2C bus taken from the Pi-Header is shared with onboard devices.
 * SCL GP03 (Pin 5)
 
 ### Devices
-* [DS3231](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/DS3231-RTC)RTC (Address 0x68)
-* [TMP102](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/TMP102-Temperature-Sensor)Temperature Sensor (Address 0x4A)
-* [ADS1115](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/ADS1115-ADC) ADC (Address 0x4B)
-* [MCP4728](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/MCP4728-DAC)DAC (Address 0x60)
-* [24C64](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/24C64-EEPROM)EEPROM (Address 0x55)
-* PCA9671 GPIO Expander ([Addresses](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/PCA9671-Addressing))
+* [DS3231](https://ditronix.github.io/projects/ipem-pihat/DS3231-RTC.html)RTC (Address 0x68)
+* [TMP102](https://ditronix.github.io/projects/ipem-pihat/TMP102-Temperature-Sensor.html)Temperature Sensor (Address 0x4A)
+* [ADS1115](https://ditronix.github.io/projects/ipem-pihat/ADS1115-ADC.html) ADC (Address 0x4B)
+* [MCP4728](https://ditronix.github.io/projects/ipem-pihat/MCP4728-DAC.html)DAC (Address 0x60)
+* [24C64](https://ditronix.github.io/projects/ipem-pihat/24C64-EEPROM.html)EEPROM (Address 0x55)
+* PCA9671 GPIO Expander ([Addresses](https://ditronix.github.io/projects/ipem-pihat/PCA9671-Addressing.html))
 	* Default address with all switches off is 0x20
 
 ![I2C Scan](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20-%20Default%20I2C%20Scan.png)
@@ -57,7 +57,7 @@ GPIO's maybe to, or from, the:
 
 The GPIO configuration allows flexibility and expansion so the **IPEM PiHat** can also be optionally stacked with one, or multiple, **IPEM PiHat Lite**'s.
 
-[Stacking Information](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/IPEM-PiHat-Stacking)
+[Stacking Information](https://ditronix.github.io/projects/ipem-pihat/IPEM-PiHat-Stacking.html)
 
 **Note**: You cannot stack multiple **IPEM PiHat**'s, as you will get I2C devices conflicts.
 
@@ -89,7 +89,7 @@ The GPIO configuration allows flexibility and expansion so the **IPEM PiHat** ca
 
 NB. When selecting DIP switch, ensure the related PCA9671  port is set to *input* (This is the default).
 
-[DIP Switches](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/DIP-Switch-Configuration)
+[DIP Switches](https://ditronix.github.io/projects/ipem-pihat/DIP-Switch-Configuration.html)
 
 ### Devices Inputs
 			

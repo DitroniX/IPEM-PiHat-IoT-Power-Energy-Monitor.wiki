@@ -25,15 +25,15 @@ The **IPEM PiHat** and **IPEM PiHat Lite** includes a NXP Semicon PCA9671 GPIO E
 
 ### PCA9671 Pin Mapping
 
-[Pin Mapping](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/IPEM-PiHat-and-IPEM-PiHat-Lite-Mapping)
+[Pin Mapping](https://ditronix.github.io/projects/ipem-pihat/IPEM-PiHat-and-IPEM-PiHat-Lite-Mapping.html)
 
 ### I2C Addressing
 
 Configuration of the I2C address is via DIP switches.  Further details:
 
-[DIP Switch Configuration](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/DIP-Switch-Configuration)
+[DIP Switch Configuration](https://ditronix.github.io/projects/ipem-pihat/DIP-Switch-Configuration.html)
 
-[PCA9671 Addressing](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/PCA9671-Addressing)
+[PCA9671 Addressing](https://ditronix.github.io/projects/ipem-pihat/PCA9671-Addressing.html)
 
 Control of the PCA9671 is via I2C.  The default address is 0x20 (all DIP switches OFF)
 

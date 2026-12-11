@@ -9,7 +9,7 @@ Two types of AC current measuring transformers may  be used:
 
 ### Input Selection
 
-[DIP Switches](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/DIP-Switches) are provide on each of the FOUR Current Transformer inputs.  This allows you to choose individually but ideally the same transformer type is recommended.
+[DIP Switches](https://ditronix.github.io/projects/ipem-pihat/DIP-Switches.html) are provide on each of the FOUR Current Transformer inputs.  This allows you to choose individually but ideally the same transformer type is recommended.
 
 ### Inverted Current Flow Readings
 
