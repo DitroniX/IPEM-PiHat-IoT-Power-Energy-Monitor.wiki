@@ -4,11 +4,13 @@
 
 ## Latest updates
 
+- **14 December 2026 · Wiki pages reorganised.** On the Docs site, Wiki Home comes first and the other guides are listed alphabetically. Project updates now have their own page.
+
 - 26-05-03 - More IPEM PiHat Lite boards in production.  Estimated later this month.
 
- - 26-04-22 - Boards back in Stock.  IPEM PiHat for Single Phase, [two jumpers have been included](https://ditronix.github.io/projects/ipem-pihat/Single-Phase-Configuration.html) in the April 2026 release of the board.
-
 ## Repository update history
+
+ - 26-04-22 - Boards back in Stock.  IPEM PiHat for Single Phase, [two jumpers have been included](https://ditronix.github.io/projects/ipem-pihat/Single-Phase-Configuration.html) in the April 2026 release of the board.
 
  - 26-04-01 - IPEM PiHat Updated to include Jumpers for Single Phase. New production run in progress.  Stock due mid April.
 
