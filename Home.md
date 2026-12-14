@@ -1,5 +1,7 @@
 # Welcome to the IPEM PiHat Raspberry Pi IoT Power Energy Monitor wiki!
 
+[Read the project updates](Updates).
+
 [CT Clamps](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/AC-Current-and-Power---CT-Clamps) · [Rogowski Coils](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/AC-Current-and-Power---Rogowski-Coils) · [ATM90E36A firmware example values](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values)
 
 ### IPEM PiHat is available in two variants:
