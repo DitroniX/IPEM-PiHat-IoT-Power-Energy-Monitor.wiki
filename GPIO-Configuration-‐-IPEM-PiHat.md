@@ -143,3 +143,7 @@ NB. When selecting DIP switch, ensure the related PCA9671 port is set to *input*
 The PCA9671 maybe reset either by:
 * Software Control
 * GP24 (Pi Header)
+
+## Related board reference
+
+[Board devices and functions](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.
