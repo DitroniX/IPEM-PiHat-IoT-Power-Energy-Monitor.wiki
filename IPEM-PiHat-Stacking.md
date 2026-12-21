@@ -31,7 +31,7 @@ DIP switches are essentially miniature switches which you can easily set simply 
 
 **It is important that the DIL switch settings, on both variants of the boards, are correctly configured**.  Further information can be found in the below.
 
-**IPEM PiHat**  [GPIO Configuration](https://ditronix.github.io/projects/ipem-pihat/GPIO-Configuration-%E2%80%90-IPEM-PiHat.html)  **IPEM PiHat Lite**  [GPIO Configuration](https://ditronix.github.io/projects/ipem-pihat/GPIO-Configuration-%E2%80%90-IPEM-PiHat-Lite.html)
+**IPEM PiHat**  [GPIO Configuration](https://ditronix.github.io/projects/ipem-pihat/GPIO-Configuration---IPEM-PiHat.html)  **IPEM PiHat Lite**  [GPIO Configuration](https://ditronix.github.io/projects/ipem-pihat/GPIO-Configuration---IPEM-PiHat-Lite.html)
 
 Further  [mapping](https://ditronix.github.io/projects/ipem-pihat/IPEM-PiHat-and-IPEM-PiHat-Lite-Mapping.html)  information
 
