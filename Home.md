@@ -15,9 +15,9 @@ A comparison table is available [Comparison Table](https://github.com/DitroniX/I
 
 These Wiki pages are dynamic and being continually updated, especially during testing.
 
-### Foundation of the design
+### About the boards
 
-Based on the popular https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor, the **IPEM PiHat's** takes both IPEC and IPEM to another level via the Raspberry Pi header.
+The **IPEM PiHat** and **IPEM PiHat Lite** provide ATM90E36-based mains power and energy monitoring for Raspberry Pi and other compatible controllers. See the [comparison table](https://docs.ditronix.net/projects/ipem-pihat/Comparison-Table) for the differences between the two variants.
 
 ### Control of both variants of the boards maybe via:
 * A Raspberry Pi, or one of the many different flavours available
@@ -31,11 +31,11 @@ Based on the popular https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor, 
 ### Configuration
 It is important to set the boards configuration, which is mainly via the 3 banks of DIP Switches.
 
- - [PCA9671 I2C Address.](https://ditronix.github.io/projects/ipem-pihat/PCA9671-Addressing.html)   Default is 0x20 when all switches are OFF
- - [ATM Configuration](https://ditronix.github.io/projects/ipem-pihat/DIP-Switch-Configuration.html)  You can configure for Pi Header control, or via the PCA9671 GPIO Expander
- - [Current Monitoring Inputs](https://ditronix.github.io/projects/ipem-pihat/DIP-Switch-Configuration.html) You can configure for YHDC CT Clamp, or Rogowski CT.  YHDC CT Clamps are the popular option.
+ - [PCA9671 I2C Address.](https://docs.ditronix.net/projects/ipem-pihat/PCA9671-Addressing.html)   Default is 0x20 when all switches are OFF
+ - [ATM Configuration](https://docs.ditronix.net/projects/ipem-pihat/DIP-Switch-Configuration.html)  You can configure for Pi Header control, or via the PCA9671 GPIO Expander
+ - [Current Monitoring Inputs](https://docs.ditronix.net/projects/ipem-pihat/DIP-Switch-Configuration.html) You can configure for YHDC CT Clamp, or Rogowski CT.  YHDC CT Clamps are the popular option.
 
-This configuration is more important when [stacking](https://ditronix.github.io/projects/ipem-pihat/IPEM-PiHat-Stacking.html) the boards, as the PCA9671 I2C Addresses must be different for each board.  
+This configuration is more important when [stacking](https://docs.ditronix.net/projects/ipem-pihat/IPEM-PiHat-Stacking.html) the boards, as the PCA9671 I2C Addresses must be different for each board.
 
 The primary control is the ATM90E36 Chip Select (ATM_/CS), which is used by the SPI communications bus.   Also see the local SPI switches which would normally be OFF when being controlled via the PCA9671 GPIO Expander.
 
