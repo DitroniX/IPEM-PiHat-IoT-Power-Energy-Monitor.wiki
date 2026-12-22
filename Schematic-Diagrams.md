@@ -1,15 +1,6 @@
 # Schematic diagrams
 
-The colour PDF helps distinguish signals and connections on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and use the schematic revision that matches your board.
-
-| Board revision | Colour PDF | BK (black) PDF |
-| --- | --- | --- |
-| PiHat — 1.2604.104 | [Colour](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2604.104%20Schematic.pdf) | [BK (black)](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2604.104%20Schematic%20BLK.pdf) |
-| PiHat — 1.2503.103 | [Colour](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2503.103%20Schematic.pdf) | Not Available |
-| PiHat — 1.2501.101 (preproduction) | [Colour](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2501.101%20Schematic.pdf) | Not Available |
-| PiHat Lite — 1.2503.103 | [Colour](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2503.103%20Schematic.pdf) | Not Available |
-| PiHat Lite — 1.2501.101 (preproduction) | [Colour](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2501.101%20Schematic.pdf) | Not Available |
-
+<!-- board-diagram:start -->
 ## Graphical board overview — IPEM PiHat — full
 
 **Overview revision: 1.2604.104.**
@@ -21,7 +12,9 @@ The colour PDF helps distinguish signals and connections on screen. The BK (blac
 Open the image in a new tab, then click it to view at 100%. The PDF is one A3 landscape page with 8 mm margins.
 
 [Board devices and functions](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/Board-Devices-and-Functions) · [All schematic revisions](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/Schematic-Diagrams)
+<!-- board-diagram:end -->
 
+<!-- board-diagram:start -->
 ## Graphical board overview — IPEM PiHat Lite
 
 **Overview revision: 1.2503.103.**
@@ -33,3 +26,16 @@ Open the image in a new tab, then click it to view at 100%. The PDF is one A3 la
 Open the image in a new tab, then click it to view at 100%. The PDF is one A3 landscape page with 8 mm margins.
 
 [Board devices and functions](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/Board-Devices-and-Functions) · [All schematic revisions](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/Schematic-Diagrams)
+<!-- board-diagram:end -->
+
+## Schematic PDF downloads
+
+The colour PDF helps distinguish signals and connections on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and use the schematic revision that matches your board.
+
+| Board revision | Colour PDF | BK (black) PDF |
+| --- | --- | --- |
+| PiHat — 1.2604.104 | [Colour](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2604.104%20Schematic.pdf) | [BK (black)](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2604.104%20Schematic%20BLK.pdf) |
+| PiHat — 1.2503.103 | [Colour](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2503.103%20Schematic.pdf) | Not Available |
+| PiHat — 1.2501.101 (preproduction) | [Colour](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2501.101%20Schematic.pdf) | Not Available |
+| PiHat Lite — 1.2503.103 | [Colour](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2503.103%20Schematic.pdf) | Not Available |
+| PiHat Lite — 1.2501.101 (preproduction) | [Colour](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2501.101%20Schematic.pdf) | Not Available |
