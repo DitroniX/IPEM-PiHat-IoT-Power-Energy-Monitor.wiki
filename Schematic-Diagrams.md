@@ -5,10 +5,10 @@ The colour PDF helps distinguish signals and connections on screen. The BK (blac
 | Board / revision | Colour PDF | BK (black) PDF |
 | --- | --- | --- |
 | PiHat — 1.2604.104 | [Colour](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2604.104%20Schematic.pdf) | [BK (black)](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2604.104%20Schematic%20BLK.pdf) |
-| PiHat — 1.2503.103 | [Colour](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2503.103%20Schematic.pdf) | Not supplied |
-| PiHat — 1.2501.101 (preproduction) | [Colour](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2501.101%20Schematic.pdf) | Not supplied |
-| PiHat Lite — 1.2503.103 | [Colour](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2503.103%20Schematic.pdf) | Not supplied |
-| PiHat Lite — 1.2501.101 (preproduction) | [Colour](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2501.101%20Schematic.pdf) | Not supplied |
+| PiHat — 1.2503.103 | [Colour](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2503.103%20Schematic.pdf) | Not Available |
+| PiHat — 1.2501.101 (preproduction) | [Colour](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2501.101%20Schematic.pdf) | Not Available |
+| PiHat Lite — 1.2503.103 | [Colour](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2503.103%20Schematic.pdf) | Not Available |
+| PiHat Lite — 1.2501.101 (preproduction) | [Colour](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2501.101%20Schematic.pdf) | Not Available |
 
 ## Graphical board overview — IPEM PiHat — full
 
