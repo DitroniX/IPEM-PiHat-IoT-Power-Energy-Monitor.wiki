@@ -2,7 +2,7 @@
 
 The colour PDF helps distinguish signals and connections on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and use the schematic revision that matches your board.
 
-| Board / revision | Colour PDF | BK (black) PDF |
+| Board revision | Colour PDF | BK (black) PDF |
 | --- | --- | --- |
 | PiHat — 1.2604.104 | [Colour](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2604.104%20Schematic.pdf) | [BK (black)](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2604.104%20Schematic%20BLK.pdf) |
 | PiHat — 1.2503.103 | [Colour](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2503.103%20Schematic.pdf) | Not Available |

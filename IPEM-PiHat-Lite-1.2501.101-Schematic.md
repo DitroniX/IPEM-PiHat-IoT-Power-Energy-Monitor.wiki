@@ -4,7 +4,7 @@ This is a **preproduction** schematic, retained for boards marked **1.2501.101**
 
 The colour PDF helps distinguish signals and connections on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and use the schematic revision that matches your board.
 
-| Board / revision | Colour PDF | BK (black) PDF |
+| Board revision | Colour PDF | BK (black) PDF |
 | --- | --- | --- |
 | PiHat Lite — 1.2501.101 (preproduction) | [Colour](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2501.101%20Schematic.pdf) | Not Available |
 
