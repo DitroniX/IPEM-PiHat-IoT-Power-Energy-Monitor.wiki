@@ -1,37 +1,23 @@
-<!-- board-diagram:start -->
-## Graphical board overview
+# PiHat Lite schematic — 1.2501.101
 
-[Board devices and interfaces diagram](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/Board-Devices-and-Interfaces-Diagram) · [Board devices and functions](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)
+This is a **preproduction** schematic, retained for boards marked **1.2501.101**.
 
-### IPEM PiHat — full
+The colour PDF helps distinguish signals and connections on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and use the schematic revision that matches your board.
 
-<a href="https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/b1f60dced75a3783486ebda2f1afef90890f22dd/Datasheets%20and%20Information/Diagrams/ipem-pihat-Board-Devices-and-Interfaces-1.2604.104-r2.pdf?v=cc1facefe39f2ca6" target="_blank" rel="noopener noreferrer">Printable PDF — IPEM PiHat — full — A3 landscape</a>
+| Board / revision | Colour PDF | BK (black) PDF |
+| --- | --- | --- |
+| PiHat Lite — 1.2501.101 (preproduction) | [Colour](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2501.101%20Schematic.pdf) | Not supplied |
 
-<a href="https://raw.githubusercontent.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/b1f60dced75a3783486ebda2f1afef90890f22dd/Datasheets%20and%20Information/Diagrams/ipem-pihat-Board-Devices-and-Interfaces-1.2604.104-r2.png?v=eebb8179c206587b" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/b1f60dced75a3783486ebda2f1afef90890f22dd/Datasheets%20and%20Information/Diagrams/ipem-pihat-Board-Devices-and-Interfaces-1.2604.104-r2.png?v=eebb8179c206587b" alt="IPEM PiHat — full board devices and interfaces diagram" /></a>
+The schematic above is for **1.2501.101**. The graphical overview below shows the latest reviewed revision named on the drawing; check your board revision before using its pin or device details.
 
-### IPEM PiHat Lite
+## Graphical board overview — IPEM PiHat Lite
 
-<a href="https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/b1f60dced75a3783486ebda2f1afef90890f22dd/Datasheets%20and%20Information/Diagrams/pihat-lite-Board-Devices-and-Interfaces-1.2503.103-r2.pdf?v=30009ff7c6670f45" target="_blank" rel="noopener noreferrer">Printable PDF — IPEM PiHat Lite — A3 landscape</a>
+**Overview revision: 1.2503.103.**
 
-<a href="https://raw.githubusercontent.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/b1f60dced75a3783486ebda2f1afef90890f22dd/Datasheets%20and%20Information/Diagrams/pihat-lite-Board-Devices-and-Interfaces-1.2503.103-r2.png?v=ccf533dbaf6ac0c9" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/b1f60dced75a3783486ebda2f1afef90890f22dd/Datasheets%20and%20Information/Diagrams/pihat-lite-Board-Devices-and-Interfaces-1.2503.103-r2.png?v=ccf533dbaf6ac0c9" alt="IPEM PiHat Lite board devices and interfaces diagram" /></a>
+<a href="https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Diagrams/pihat-lite-Board-Devices-and-Interfaces-1.2503.103-r2.pdf?v=7d6ea3a9dac33ab7" target="_blank" rel="noopener noreferrer">Printable PDF — IPEM PiHat Lite — A3 landscape</a> · <a href="https://raw.githubusercontent.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/main/Datasheets%20and%20Information/Diagrams/pihat-lite-Board-Devices-and-Interfaces-1.2503.103-r2.svg?v=4cfb48770f44e8dd" target="_blank" rel="noopener noreferrer">Vector SVG</a>
 
-Open a diagram in a new tab. The browser fits it to the window; click the image there to zoom to 100%. The diagram page also provides vector artwork and the device and interface overview.
-<!-- board-diagram:end -->
+<a href="https://raw.githubusercontent.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/main/Datasheets%20and%20Information/Diagrams/pihat-lite-Board-Devices-and-Interfaces-1.2503.103-r2.png?v=27d5c2e1de3e5239" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/main/Datasheets%20and%20Information/Diagrams/pihat-lite-Board-Devices-and-Interfaces-1.2503.103-r2.png?v=27d5c2e1de3e5239" alt="IPEM PiHat Lite board devices and interfaces diagram" /></a>
 
-This is the preproduction schematic of the **IPEM Raspberry Pi PiHat Lite ATM90E36 1.2501.101**. Once the board is fabricated, populated and fully tested, the final production release will be fabricated/populated/tested.
+Open the image in a new tab, then click it to view at 100%. The PDF is one A3 landscape page with 8 mm margins.
 
-![IPEM Raspberry Pi PiHat Lite ATM90E36 1.2501.101 Schematic](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2501.101%20Schematic.png)
-
-[Schematic PDF](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2501.101%20Schematic.pdf)
-
-## Related board reference
-
-[Board devices and functions](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.
-
-
-<!-- reviewed-schematic-pdfs:start -->
-## Reviewed schematic PDF downloads
-
-- [IPEM PiHat — full — 1.2604.104](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2604.104%20Schematic.pdf)
-- [IPEM PiHat Lite — 1.2503.103](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2503.103%20Schematic.pdf)
-<!-- reviewed-schematic-pdfs:end -->
+[Board devices and functions](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/Board-Devices-and-Functions) · [All schematic revisions](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/Schematic-Diagrams)
