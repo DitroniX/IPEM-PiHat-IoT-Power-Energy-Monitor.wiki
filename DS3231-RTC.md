@@ -17,13 +17,13 @@ Alarms can be used for periodic tasks, or one-time alerts.
 
 ### Datasheet
 
-[DS3231 Datasheet](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/DS3231%20Datasheet.pdf)
+[DS3231 Datasheet](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Datasheets/DS3231%20Datasheet.pdf)
 
 ### I2C
 
 Control of the DS3231 is via I2C.  The address is 0x68.
 
-![I2C Scan](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20-%20Default%20I2C%20Scan.png)
+![I2C Scan](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Jumpers/IPEM%20PiHat%20-%20Default%20I2C%20Scan.png)
 
 ### GPIO
 
@@ -40,9 +40,9 @@ The battery connector is a JST-BM02B-SRSS-TB(LF)(SN).  This is the same type (JS
 
 The below photo shows the CR2032 Coin Cell holder plugged into the **IPEM PiHat**.
 
-![RTC Battery Connection](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20RTC%20Battery.jpg)
+![RTC Battery Connection](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/IPEM%20PiHat%20RTC%20Battery.jpg)
 
-![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Layout%20Topology%20-%20%20Devices%20Bottom.jpg)
+![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Diagrams/IPEM%20PiHat%20Layout%20Topology%20-%20%20Devices%20Bottom.jpg)
 
 ### Command Line
 

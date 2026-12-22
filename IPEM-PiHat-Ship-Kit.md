@@ -25,5 +25,5 @@ In the Box for IPEM PiHat Lite
 
 # Photos of the Ship Kits
 
-![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Lite%20Ship%20Kit.jpg)
-![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Lite%20Packaged.jpg)
+![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/IPEM%20PiHat%20Lite%20Ship%20Kit.jpg)
+![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/IPEM%20PiHat%20Lite%20Packaged.jpg)

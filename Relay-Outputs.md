@@ -30,5 +30,5 @@ Each relay has a LED to indicate activity.
 
 The below image shows the two relays, output connections and representative relay contact topology.
 
-![IPEM PiHat Isolated Relay Outputs](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Isolated%20Relays.jpg)
+![IPEM PiHat Isolated Relay Outputs](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/IPEM%20PiHat%20Isolated%20Relays.jpg)
 

@@ -29,10 +29,10 @@ The DIP switches are shown in the below examples.  Each switch bank has four, or
 Full DIP Switch Configuration information can be found [here.](https://ditronix.github.io/projects/ipem-pihat/DIP-Switch-Configuration.html)
 
 ### IPEM PiHat DIP Switch Configuration
-![IPEM PiHat DIP Switch Configuration](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Layout%20Topology%20-%20DIP%20Switches.jpg)
+![IPEM PiHat DIP Switch Configuration](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Jumpers/IPEM%20PiHat%20Layout%20Topology%20-%20DIP%20Switches.jpg)
 
 
 ### IPEM PiHat Lite DIP Switch Configuration
-![IPEM PiHat Lite DIP Switch Configuration](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Lite%20Layout%20Topology%20-%20DIP%20Switches.jpg)
+![IPEM PiHat Lite DIP Switch Configuration](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Jumpers/IPEM%20PiHat%20Lite%20Layout%20Topology%20-%20DIP%20Switches.jpg)
 
 

@@ -19,7 +19,7 @@ Connections are:
 * 3 - Phase 3
 * COM - Common
 
-![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/AC%20Three%20Phase%20Sinewave%20Plot.jpg)
+![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Diagrams/AC%20Three%20Phase%20Sinewave%20Plot.jpg)
 
 ### **AC Voltage**
 
@@ -34,9 +34,9 @@ See [AC Mains Voltage Transformers](AC-Mains-Voltage-Transformers) for transform
 
 #### Transformer connection diagram
 
-![Transformer Connections](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20AC%20Input%20Connections.png)
+![Transformer Connections](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Diagrams/IPEM%20AC%20Input%20Connections.png)
 
-[Transformer Connections PDF](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20AC%20Input%20Connections.pdf)
+[Transformer Connections PDF](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Diagrams/IPEM%20AC%20Input%20Connections.pdf)
 
 ##  Single Phase
 
@@ -44,7 +44,7 @@ This is the typical house or office, where you have a single phase supply.
 
 In this 'mode' the board is able to monitor three separate circuits, all on the same phase.  An example is the house, inverter and garage.
 
-![Single Phase](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20-%20Single%20Phase%20Jumpers.png)
+![Single Phase](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Jumpers/IPEM%20PiHat%20-%20Single%20Phase%20Jumpers.png)
 
 ### **Connections**
 

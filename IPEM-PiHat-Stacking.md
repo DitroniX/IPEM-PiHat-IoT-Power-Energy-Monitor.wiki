@@ -17,9 +17,9 @@ or
 * 1 x **IPEM PiHat Lite** + 63 x **IPEM PiHat Lite**'s
 	* 64 x **IPEM PiHat Lite**'s
 
-![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Stacked%20-%20Testing.JPG)
+![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/IPEM%20PiHat%20Stacked%20-%20Testing.JPG)
 
-![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Stacking%20Examples.jpg)
+![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/IPEM%20PiHat%20Stacking%20Examples.jpg)
 
 ## Stacking Configuration
 
@@ -46,6 +46,6 @@ Each Stacking Header Kit (Raspberry Pi PiHat Female Long Pin Header)
 -   4 x M2.5 DIN934 Black Nylon Hexagon Nuts
 -   4 x M2.5 6mm Round Cross Head Screws
 
-![IPEM PiHat Stacking Header](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Stacking%20Headers%20with%20Standoff%20Fixings.jpg)
+![IPEM PiHat Stacking Header](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/Stacking%20Headers%20with%20Standoff%20Fixings.jpg)
 
 _Note.  The above stacking image is an example only._

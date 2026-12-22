@@ -1,6 +1,6 @@
 IPEM PiHat and PiHat Lite monitors AC current on supported channels using an external sensor. Use the sensor and current-input settings for your board revision.
 
-![Sinewave Plot](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/AC%20Three%20Phase%20Sinewave%20Plot.jpg)
+![Sinewave Plot](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Diagrams/AC%20Three%20Phase%20Sinewave%20Plot.jpg)
 
 ## Current Measurement and Cables
 

@@ -21,7 +21,7 @@ The **IPEM PiHat** and **IPEM PiHat Lite** includes a NXP Semicon PCA9671 GPIO E
 
 ### Default PCA9671 Pin States (WIP)
 
-![Default PCA9671](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/PCA9671%20GPIO%20Expander%20Defaults.jpg)
+![Default PCA9671](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Jumpers/PCA9671%20GPIO%20Expander%20Defaults.jpg)
 
 ### PCA9671 Pin Mapping
 
@@ -41,7 +41,7 @@ Control of the PCA9671 is via I2C.  The default address is 0x20 (all DIP switche
 	 
 	sudo i2cdetect -y 1
 
-![I2C Scan](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20-%20Default%20I2C%20Scan.png)
+![I2C Scan](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Jumpers/IPEM%20PiHat%20-%20Default%20I2C%20Scan.png)
 ### Registers
 
 IPEM PiHat and IPEM PiHat Lite PCA9671 GPIO Ports - Default Settings:
@@ -152,7 +152,7 @@ See Page 12 of the Datasheet for Other Register Addresses which are not shown in
 
 ### Datasheets
 
-[PCA9671 Datasheet](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/PCA9671%20Datasheet.pdf)
+[PCA9671 Datasheet](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Datasheets/PCA9671%20Datasheet.pdf)
 
 [PCA9671 Datasheet](https://www.nxp.com/docs/en/data-sheet/PCA9671.pdf)
 

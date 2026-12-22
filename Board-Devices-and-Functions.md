@@ -7,15 +7,15 @@
 
 ### IPEM PiHat — full
 
-<a href="https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Diagrams/ipem-pihat-Board-Devices-and-Interfaces-1.2604.104-r2.pdf?v=258a07bf06eb9091" target="_blank" rel="noopener noreferrer">Printable PDF — IPEM PiHat — full — A3 landscape</a>
+<a href="https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Diagrams/ipem-pihat-Board-Devices-and-Interfaces-1.2604.104-r2.pdf?v=258a07bf06eb9091" target="_blank" rel="noopener noreferrer">Printable PDF — IPEM PiHat — full — A3 landscape</a>
 
-<a href="https://raw.githubusercontent.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/main/Datasheets%20and%20Information/Diagrams/ipem-pihat-Board-Devices-and-Interfaces-1.2604.104-r2.png?v=4bf2377a24766e25" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/main/Datasheets%20and%20Information/Diagrams/ipem-pihat-Board-Devices-and-Interfaces-1.2604.104-r2.png?v=4bf2377a24766e25" alt="IPEM PiHat — full board devices and interfaces diagram" /></a>
+<a href="https://raw.githubusercontent.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/main/Documents/Diagrams/ipem-pihat-Board-Devices-and-Interfaces-1.2604.104-r2.png?v=4bf2377a24766e25" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/main/Documents/Diagrams/ipem-pihat-Board-Devices-and-Interfaces-1.2604.104-r2.png?v=4bf2377a24766e25" alt="IPEM PiHat — full board devices and interfaces diagram" /></a>
 
 ### IPEM PiHat Lite
 
-<a href="https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Diagrams/pihat-lite-Board-Devices-and-Interfaces-1.2503.103-r2.pdf?v=7d6ea3a9dac33ab7" target="_blank" rel="noopener noreferrer">Printable PDF — IPEM PiHat Lite — A3 landscape</a>
+<a href="https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Diagrams/pihat-lite-Board-Devices-and-Interfaces-1.2503.103-r2.pdf?v=7d6ea3a9dac33ab7" target="_blank" rel="noopener noreferrer">Printable PDF — IPEM PiHat Lite — A3 landscape</a>
 
-<a href="https://raw.githubusercontent.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/main/Datasheets%20and%20Information/Diagrams/pihat-lite-Board-Devices-and-Interfaces-1.2503.103-r2.png?v=27d5c2e1de3e5239" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/main/Datasheets%20and%20Information/Diagrams/pihat-lite-Board-Devices-and-Interfaces-1.2503.103-r2.png?v=27d5c2e1de3e5239" alt="IPEM PiHat Lite board devices and interfaces diagram" /></a>
+<a href="https://raw.githubusercontent.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/main/Documents/Diagrams/pihat-lite-Board-Devices-and-Interfaces-1.2503.103-r2.png?v=27d5c2e1de3e5239" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/main/Documents/Diagrams/pihat-lite-Board-Devices-and-Interfaces-1.2503.103-r2.png?v=27d5c2e1de3e5239" alt="IPEM PiHat Lite board devices and interfaces diagram" /></a>
 
 Open a diagram in a new tab. The browser fits it to the window; click the image there to zoom to 100%. The diagram page also provides vector artwork and the device and interface overview.
 <!-- board-diagram:end -->
@@ -99,10 +99,10 @@ This section can be extended with source-backed operating modes, software power 
 The **IPEM PiHat** and **IPEM PiHat Lite** Devices are shown below
 
 ### IPEM PiHat Devices
-![IPEM PiHat Devices](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Layout%20Topology%20-%20%20Devices%20Top.jpg)
-![IPEM PiHat Devices](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Layout%20Topology%20-%20%20Devices%20Bottom.jpg)
+![IPEM PiHat Devices](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Diagrams/IPEM%20PiHat%20Layout%20Topology%20-%20%20Devices%20Top.jpg)
+![IPEM PiHat Devices](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Diagrams/IPEM%20PiHat%20Layout%20Topology%20-%20%20Devices%20Bottom.jpg)
 
 
 ### IPEM PiHat Lite Devices
-![IPEM PiHat Lite Devices](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Lite%20Layout%20Topology%20-%20%20Devices%20Top.jpg)
-![IPEM PiHat Lite Devices](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Lite%20Layout%20Topology%20-%20%20Devices%20Bottom.jpg)
+![IPEM PiHat Lite Devices](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Diagrams/IPEM%20PiHat%20Lite%20Layout%20Topology%20-%20%20Devices%20Top.jpg)
+![IPEM PiHat Lite Devices](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Diagrams/IPEM%20PiHat%20Lite%20Layout%20Topology%20-%20%20Devices%20Bottom.jpg)

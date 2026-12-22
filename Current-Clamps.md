@@ -27,12 +27,12 @@ The original IPEM design provided for using the YHDC SCT-013 100A-50mA and is st
 Simply plug the CT clamp(s) into the board and clip over a mains tail cable.
 
 **Part# YHDC SCT-013 100A-50mA**
-![YHDC SCT-013 100A-50mA](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/YHDC%20SCT-013%20100A-50mA.JPG)
+![YHDC SCT-013 100A-50mA](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/YHDC%20SCT-013%20100A-50mA.JPG)
 
-[YHDC SCT-013 100A-50mA Datasheet](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-000-100A-50mA.pdf)
+[YHDC SCT-013 100A-50mA Datasheet](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Datasheets/SCT013-000-100A-50mA.pdf)
 
 
-![IPEM CT Clamp connected to Consumer Unit Tails](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20CT%20Clamp%20connected%20to%20Consumer%20Unit%20Tails.jpg)
+![IPEM CT Clamp connected to Consumer Unit Tails](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/IPEM%20CT%20Clamp%20connected%20to%20Consumer%20Unit%20Tails.jpg)
 
 ## **Rogowski Current Transformer**
 
@@ -44,14 +44,14 @@ These current transformers are typically for high currents and not normally for 
 
 These allow for the cable to pass through the center hole. As such, installation is not as easy as the clip on CT clamps.  However, they are smaller and should fit inside the consumer unit, so on separate circuits.
 
-![Rogowski Current Transformer PA3202NL from Pulse Electronics](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/PA3202NL%20Transformer%20Pulse%20Electronics.jpg)
+![Rogowski Current Transformer PA3202NL from Pulse Electronics](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/PA3202NL%20Transformer%20Pulse%20Electronics.jpg)
 
-[PA3202NL Datasheet](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/PA320xNL_Series_DS.pdf)
+[PA3202NL Datasheet](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Datasheets/PA320xNL_Series_DS.pdf)
 
 **Rogowski Flexible Current Transformer Example**
 
 These flexible current transformers are generally used for high current measuring and are not that ideal for typical domestic or offices etc. due to the size.
 
-![Rogowski Flexible Current Transformer Example](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Rogowski%20Current%20Transofrmer%20Coil.jpg)
+![Rogowski Flexible Current Transformer Example](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/Rogowski%20Current%20Transofrmer%20Coil.jpg)
 
 *The flexible Rogowski have not yet been tested on IPEM as yet but should work.*

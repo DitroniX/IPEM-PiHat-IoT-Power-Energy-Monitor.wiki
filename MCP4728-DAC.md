@@ -10,13 +10,13 @@ The **IPEM PiHat** includes a Microchip MCP4728 DAC
 
 ### Datasheet
 
-[MCP4728 Datasheet](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/MCP4728-E_UN%20Datasheet.pdf)
+[MCP4728 Datasheet](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Datasheets/MCP4728-E_UN%20Datasheet.pdf)
 
 ### I2C
 
 Control of the MCP4728is via I2C.  The address is 0x62.
 
-![I2C Scan](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20-%20Default%20I2C%20Scan.png)
+![I2C Scan](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Jumpers/IPEM%20PiHat%20-%20Default%20I2C%20Scan.png)
 
 
 ### Command Line

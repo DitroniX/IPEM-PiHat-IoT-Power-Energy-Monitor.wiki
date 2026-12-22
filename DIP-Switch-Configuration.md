@@ -52,7 +52,7 @@ The ATM90E36 has programable power mode mapping.
 
 For default user operation, the *Normal* setting is used.  **Switch 1 and 3 ON.  2 and 4 OFF.**
 
-Further information on Power Modes can be found in the [datasheet](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel%20M90E36A%20Datasheet%20%28Annotated%29.pdf)  Page 19 (3.7)
+Further information on Power Modes can be found in the [datasheet](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Datasheets/Atmel%20M90E36A%20Datasheet%20(Annotated).pdf)  Page 19 (3.7)
 
 ##  **3) Current Sensor Type**  
 
@@ -78,11 +78,11 @@ The primary control is the ATM90E36 Chip Select (ATM_/CS), which is used by the 
 
 
 ### IPEM PiHat DIP Switch Configuration
-![IPEM PiHat DIP Switch Configuration](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Layout%20Topology%20-%20DIP%20Switches.jpg)
+![IPEM PiHat DIP Switch Configuration](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Jumpers/IPEM%20PiHat%20Layout%20Topology%20-%20DIP%20Switches.jpg)
 
 
 ### IPEM PiHat Lite DIP Switch Configuration
-![IPEM PiHat Lite DIP Switch Configuration](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Lite%20Layout%20Topology%20-%20DIP%20Switches.jpg)
+![IPEM PiHat Lite DIP Switch Configuration](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Jumpers/IPEM%20PiHat%20Lite%20Layout%20Topology%20-%20DIP%20Switches.jpg)
 
 # DIP Switch Defaults for Local
 
@@ -100,14 +100,14 @@ Red = ON (Slide Switch).
 Same settings are used for BOTH boards.
 
 IPEM PiHat - Local SPI
-![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Layout%20DIP%20Defaults%20for%20Local.jpg)
+![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Jumpers/IPEM%20PiHat%20Layout%20DIP%20Defaults%20for%20Local.jpg)
 
-![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Layout%20DIP%20Defaults%20for%20Local%20-%20Close%20Up.jpg)
+![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Jumpers/IPEM%20PiHat%20Layout%20DIP%20Defaults%20for%20Local%20-%20Close%20Up.jpg)
 
 IPEM PiHat Lite - Local SPI
-![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Lite%20Layout%20DIP%20Defaults%20for%20Local.jpg)
+![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Jumpers/IPEM%20PiHat%20Lite%20Layout%20DIP%20Defaults%20for%20Local.jpg)
 
-![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Lite%20Layout%20DIP%20Defaults%20for%20Local%20-%20Close%20Up.jpg)
+![](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Jumpers/IPEM%20PiHat%20Lite%20Layout%20DIP%20Defaults%20for%20Local%20-%20Close%20Up.jpg)
 
 
 

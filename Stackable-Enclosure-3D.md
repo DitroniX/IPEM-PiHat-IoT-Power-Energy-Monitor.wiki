@@ -1,9 +1,9 @@
 A custom stackable and expandable 3D printable enclosure is being designed by a colleague to house a Raspberry Pi, **IPEM PiHat** and/or **IPEM PiHat Lite**'s.
 
-[3D Files](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/tree/main/Enclosure%203D)
+[3D Files](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/tree/main/Documents/Mechanical/Enclosure)
 
 Example Stacked Render
-![Example IPEM PiHat Enclosure Render](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Enclosure%203D/IPEM_PiHat_Assembly_Fan_Ope+End_screws_Hexnuts%20v30.png)
+![Example IPEM PiHat Enclosure Render](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Mechanical/Enclosure/IPEM_PiHat_Assembly_Fan_Ope%2BEnd_screws_Hexnuts%20v30.png)
 
 ## **Development**
 
@@ -17,8 +17,8 @@ Lots of other testing needs to move forwards first and so further details will f
 
 Initial Draft (Alpha) Enclosure
 
-![IPEM PiHat Enclosure Initial Draft 3D](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Stackable%20Enclosure%20DRAFT%201.jpg)
+![IPEM PiHat Enclosure Initial Draft 3D](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/IPEM%20PiHat%20Stackable%20Enclosure%20DRAFT%201.jpg)
 
-![IPEM PiHat Enclosure Initial Draft 3D](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Stackable%20Enclosure%20DRAFT%202.jpg)
+![IPEM PiHat Enclosure Initial Draft 3D](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/IPEM%20PiHat%20Stackable%20Enclosure%20DRAFT%202.jpg)
 
-![IPEM PiHat Enclosure Initial Draft 3D](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Stackable%20Enclosure%20DRAFT%203.jpg)
+![IPEM PiHat Enclosure Initial Draft 3D](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/IPEM%20PiHat%20Stackable%20Enclosure%20DRAFT%203.jpg)
