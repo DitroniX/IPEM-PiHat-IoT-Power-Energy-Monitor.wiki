@@ -11,6 +11,12 @@
 
 A comparison table is available [Comparison Table](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/Comparison-Table)
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Switch settings](https://docs.ditronix.net/projects/ipem-pihat/DIP-Switch-Configuration) · [FAQ](https://docs.ditronix.net/projects/ipem-pihat/FAQ) · [Board devices](https://docs.ditronix.net/projects/ipem-pihat/Board-Devices-and-Functions) · [Discussions](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/discussions)
+<!-- /ditronix-guide-links -->
+
 ### Wiki Updates
 
 These Wiki pages are dynamic and being continually updated, especially during testing.
