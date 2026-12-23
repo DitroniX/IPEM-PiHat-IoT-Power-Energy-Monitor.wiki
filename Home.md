@@ -1,5 +1,27 @@
 # Welcome to the IPEM PiHat Raspberry Pi IoT Power Energy Monitor wiki!
 
+<!-- ditronix-project-overview -->
+IPEM PiHat and PiHat Lite add mains power and energy monitoring to a Raspberry Pi or another compatible external controller.
+<!-- /ditronix-project-overview -->
+
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Switch settings](https://docs.ditronix.net/projects/ipem-pihat/DIP-Switch-Configuration) · [FAQ](https://docs.ditronix.net/projects/ipem-pihat/FAQ) · [Board devices](https://docs.ditronix.net/projects/ipem-pihat/Board-Devices-and-Functions) · [Board updates](https://docs.ditronix.net/projects/ipem-pihat/Updates) · [Discussions](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/discussions)
+<!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Host | Uses an external controller rather than an onboard ESP32 application MCU. |
+| Metering | ATM90E36 measurements for voltage, current, power and energy. |
+| Inputs | AC voltage references and CT or Rogowski current sensing. |
+| Variants | PiHat and PiHat Lite have different fitted peripherals; check the matching schematic. |
+| Integration | Host-side examples, pinouts and setup guidance. |
+<!-- /ditronix-project-at-a-glance -->
+
 [CT Clamps](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/AC-Current-and-Power---CT-Clamps) · [Rogowski Coils](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/AC-Current-and-Power---Rogowski-Coils) · [ATM90E36A firmware example values](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values)
 
 ### IPEM PiHat is available in two variants:
@@ -9,11 +31,7 @@
 
 A comparison table is available [Comparison Table](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/Comparison-Table)
 
-<!-- ditronix-guide-links -->
-## Find a guide
 
-[Switch settings](https://docs.ditronix.net/projects/ipem-pihat/DIP-Switch-Configuration) · [FAQ](https://docs.ditronix.net/projects/ipem-pihat/FAQ) · [Board devices](https://docs.ditronix.net/projects/ipem-pihat/Board-Devices-and-Functions) · [Board updates](https://docs.ditronix.net/projects/ipem-pihat/Updates) · [Discussions](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/discussions)
-<!-- /ditronix-guide-links -->
 
 ### Wiki Updates
 
